@@ -1,5 +1,7 @@
 # budgeted-project-planning
 
+当前发行：[v1.1.1](https://github.com/AresJef/budgeted-project-planning/releases/tag/v1.1.1)。安装后可从 `SKILL.md` 文件头的 `metadata.version` 查询发行版本。
+
 把代码开发、重构、优化或续接项目拆成可验收步骤，在用户确定的总时间预算内规划和推进。每步设置预算，首次超时在安全边界自查；可调整阶段软目标，保留原预算、真实用时和有效证据。
 
 正文使用“用户 / 规划 Agent / 执行 Agent”，不依赖特定模型、宿主、连接器或自动计时工具。两种 Agent 职责可由同一 Agent 承担。完整执行规则以 [SKILL.md](SKILL.md) 和相应 references 为准。
@@ -80,7 +82,7 @@ Agent 从本地完整包安装时，应核实当前宿主支持的 Skill 安装�
 用户可复制以下一句话交给 Agent：
 
 ```text
-请帮我安装这个 Skill：https://github.com/AresJef/budgeted-project-planning
+请从 https://github.com/AresJef/budgeted-project-planning 安装 budgeted-project-planning，仓库根路径是 .，固定到 v1.1.1。
 ```
 
 ## 来源、许可与验证边界
